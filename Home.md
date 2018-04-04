@@ -1,0 +1,3 @@
+1StreetArt est une application permettant de geotagger des oeuvres de StreetArt dans Paris.
+
+A défaut d'être original, c'est une bonne manière pour apprendre à coder sur Android puisqu'elle met en oeuvre Google Maps, SQLite, SMS, utilisation de Web Services et différentes considérations propres à cette plateforme : permissions, versions de SDK...
