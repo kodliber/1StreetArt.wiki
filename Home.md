@@ -6,11 +6,11 @@ A défaut d'être un projet original, c'est une bonne manière pour apprendre à
 Faire découvrir le StreetArt à travers des balades dans Paris, ou l'inverse.
 
 # Fonctionnalités
-
+## Balades
 L'utilisateur se voit présenté la carte de Paris dans la moitié supérieure de l'écran et une liste de photos dans la partie inférieure. 
 
 Un clic ("touch") sur une image positionne un marqueur sur la carte. 
-
+## Contribution
 Le __floating action button__ déclenche l'application Google Camera pour prendre un cliché. 
 En retour, l'image apparaît dans la collection personnelle de l'utilisateur qui peut choisir d'en partager à la communauté en l'envoyant pour approbation à un administrateur de la plate-forme web.
 
