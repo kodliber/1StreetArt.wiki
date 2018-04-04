@@ -1,0 +1,1 @@
+L'envoi de SMS sera utile pour signaler au responsable éditorial du site porteur qu'une image a été soumise à approbation.
