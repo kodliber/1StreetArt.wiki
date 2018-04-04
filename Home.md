@@ -13,3 +13,8 @@ Un clic ("touch") sur une image positionne un marqueur sur la carte.
 
 Le __floating action button__ déclenche l'application Google Camera pour prendre un cliché. 
 En retour, l'image apparaît dans la collection personnelle de l'utilisateur qui peut choisir d'en partager à la communauté en l'envoyant pour approbation à un administrateur de la plate-forme web.
+
+# Communauté
+Chaque utilisateur de l'application peut soumettre un cliché pour partager ses découvertes et participer au recensement des oeuvres de StreetArt.
+Les images sont stockées sur un serveur. Elles sont envoyées par les utilisateurs et sélectionnées par un "responsable éditorial" qui approuve ou rejete les soumissions. Les photos approuvées sont intégrées à la base de données du site, et sont consultables sur les téléphones.
+
