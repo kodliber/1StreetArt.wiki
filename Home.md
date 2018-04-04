@@ -3,7 +3,7 @@
 A défaut d'être un projet original, c'est une bonne manière pour apprendre à coder sur Android puisqu'elle met en oeuvre Google Maps, SQLite, SMS, utilisation de Web Services et différentes considérations propres à cette plateforme : permissions, versions de SDK...
 
 # Objectif
-Faire découvrir Paris à travers des balades StreetArt, ou l'inverse.
+Faire découvrir le StreetArt à travers des balades dans Paris, ou l'inverse.
 
 # Fonctionnalités
 
